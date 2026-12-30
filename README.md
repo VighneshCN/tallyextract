@@ -6,7 +6,7 @@ It only **reads** TallyPrime. It changes nothing, installs nothing and sends not
 
 ## Download
 
-**[Download Tally-data-copy.zip](https://github.com/VighneshCN/tallyextract/releases/latest/download/Tally-data-copy.zip)**
+**[Download Tally-data-copy.zip](https://github.com/VighneshCN/tallyextract/raw/main/Tally-data-copy.zip)**
 
 You need a Windows computer with TallyPrime (or TallyPrime Edit Log). Download it on that computer.
 
