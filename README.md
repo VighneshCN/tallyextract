@@ -8,6 +8,9 @@ It only **reads** TallyPrime. It changes nothing, installs nothing and sends not
 
 **[Download Tally-data-copy.zip](https://github.com/VighneshCN/tallyextract/raw/main/Tally-data-copy.zip)**
 
+Only if you were asked to try the newer version, which lets you choose the last five years or all of them:
+[Download Tally-data-copy-new.zip](https://github.com/VighneshCN/tallyextract/raw/main/Tally-data-copy-new.zip)
+
 You need a Windows computer with TallyPrime (or TallyPrime Edit Log). Download it on that computer.
 
 ## What the file it makes holds
