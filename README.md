@@ -13,8 +13,8 @@ You need a Windows computer with TallyPrime (or TallyPrime Edit Log). Download i
 ## What the file it makes holds
 
 The file holds the **full books** of the companies you pick, so pick only companies you are allowed to share.
-It includes every ledger and entry, party names and tax numbers, bank details on entries, and a short note about
-your computer. [NOTICE](NOTICE) lists everything.
+It includes every ledger and entry, party and buyer names and tax numbers, bank details on entries, stock details
+and a short note about your computer. [NOTICE](NOTICE) lists everything.
 
 ## Steps
 

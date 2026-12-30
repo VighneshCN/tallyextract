@@ -13,7 +13,9 @@ What is read, from the companies you choose, for every year in their books
     IFSC codes, cheque and bank reference numbers;
   - tax details, including TDS, GST, e-invoice and e-way bill details;
   - groups, voucher types, stock items, godowns (with addresses), cost centres,
-    budgets and related-party markings.
+    budgets and related-party markings;
+  - buyer names on sales bills, the original bill a credit or debit note
+    refers to, stock moved by stock journals, and HSN codes.
   The file you send back therefore holds the FULL BOOKS of those companies.
   It also holds a short note about your computer: its memory, free disk space,
   and whether it slept, restarted or had a program fail while the copy ran.
