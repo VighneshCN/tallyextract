@@ -3,7 +3,8 @@ NOTICE
 Why this copy is made
   The data will be used to test accounting software.
 
-What is read, from the companies you choose, for every year in their books
+What is read, from the companies you choose, for the years you choose (the last five,
+or all of them). The year before the first one chosen is read too, in full.
   - the company's name, its tax numbers (PAN, TAN, GST numbers) and its settings;
   - every ledger, including party names, their PAN and GST numbers, state, PIN
     code and MSME number;

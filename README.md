@@ -8,14 +8,13 @@ It only **reads** TallyPrime. It changes nothing, installs nothing and sends not
 
 **[Download Tally-data-copy.zip](https://github.com/VighneshCN/tallyextract/raw/main/Tally-data-copy.zip)**
 
-Only if you were asked to try the newer version, which lets you choose the last five years or all of them:
-[Download Tally-data-copy-new.zip](https://github.com/VighneshCN/tallyextract/raw/main/Tally-data-copy-new.zip)
-
 You need a Windows computer with TallyPrime (or TallyPrime Edit Log). Download it on that computer.
 
 ## What the file it makes holds
 
 The file holds the **full books** of the companies you pick, so pick only companies you are allowed to share.
+For a company with more than five years you choose the last five (counted from its last entry) or all of them;
+the year before the first one chosen is read too, in full.
 It includes every ledger and entry, party and buyer names and tax numbers, bank details on entries, stock details
 and a short note about your computer. [NOTICE](NOTICE) lists everything.
 
@@ -30,8 +29,10 @@ The reading can take from minutes to hours, but your own part is about five minu
    **More info**, then **Run anyway**. If a small box asks, click **Run**.
    It lists your companies. Press Enter for all of them, or type their numbers (like `1,3`) and press Enter.
    If something is wrong, it tells you what to do.
+   For a company with more than five years it shows the last five years and asks once: press Enter to read those,
+   type `ALL` for every year, or type `CHANGE` to pick another last year.
 4. **Wait** for "DONE" (or "Finished, except ..."). A folder opens with one file selected, called
-   `Tally data <date> ... .zip`. If it stops half way (sleep, power cut, full disk), double-click START HERE
+   `Tally data <date> ... .zip`. Share that file, not a zip of the folder that you make yourself. If it stops half way (sleep, power cut, full disk), double-click START HERE
    again and it carries on.
 
 ## How to share the result
